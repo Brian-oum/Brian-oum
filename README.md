@@ -40,7 +40,8 @@ Programming Languages
 </p>Backend & Application Development
 <p align="left">
   <img src="https://skillicons.dev/icons?i=django,bootstrap" alt="Frameworks"/>
-</p>- Python and Django
+</p>
+- Python and Django
 - Django REST Framework
 - RESTful API design and development
 - Backend architecture and application logic
